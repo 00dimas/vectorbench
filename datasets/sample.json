@@ -1,0 +1,33 @@
+{
+  "name": "sample-fruits-languages-animals",
+  "documents": [
+    {"id": "doc-1", "text": "Apples are a crisp, sweet fruit that grows on trees."},
+    {"id": "doc-2", "text": "Bananas are a soft tropical fruit rich in potassium."},
+    {"id": "doc-3", "text": "Oranges are a citrus fruit known for their vitamin C."},
+    {"id": "doc-4", "text": "Grapes are small fruit that grow in clusters on vines."},
+    {"id": "doc-5", "text": "Mangoes are a sweet tropical fruit popular in summer."},
+    {"id": "doc-6", "text": "Python is a popular programming language known for readability."},
+    {"id": "doc-7", "text": "JavaScript is a programming language that runs in web browsers."},
+    {"id": "doc-8", "text": "Rust is a systems programming language focused on memory safety."},
+    {"id": "doc-9", "text": "Go is a programming language designed for simplicity and concurrency."},
+    {"id": "doc-10", "text": "TypeScript is a typed superset of the JavaScript programming language."},
+    {"id": "doc-11", "text": "Lions are large wild cats that live in prides across Africa."},
+    {"id": "doc-12", "text": "Elephants are the largest land animals, known for their memory."},
+    {"id": "doc-13", "text": "Dolphins are intelligent marine animals that live in pods."},
+    {"id": "doc-14", "text": "Eagles are birds of prey known for their sharp eyesight."},
+    {"id": "doc-15", "text": "Wolves are social animals that hunt together in packs."},
+    {"id": "doc-16", "text": "Strawberries are a red fruit often used in desserts."},
+    {"id": "doc-17", "text": "Ruby is a programming language known for elegant syntax."},
+    {"id": "doc-18", "text": "Tigers are solitary wild cats known for their orange and black stripes."},
+    {"id": "doc-19", "text": "Pineapples are a tropical fruit with a spiky outer skin."},
+    {"id": "doc-20", "text": "Kotlin is a programming language that runs on the Java virtual machine."}
+  ],
+  "queries": [
+    {"id": "q-fruit-1", "text": "Which fruit is sweet and grows on trees?"},
+    {"id": "q-fruit-2", "text": "Tell me about tropical fruit."},
+    {"id": "q-lang-1", "text": "What programming language is known for readability and simplicity?"},
+    {"id": "q-lang-2", "text": "Which language runs in web browsers?"},
+    {"id": "q-animal-1", "text": "What wild cats live in Africa?"},
+    {"id": "q-animal-2", "text": "Tell me about intelligent marine animals."}
+  ]
+}

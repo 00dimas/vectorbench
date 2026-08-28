@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vectorbench"
+version = "0.1.0"
+description = "Benchmark recall@k, latency, and resource usage across vector databases on the same dataset and vectors."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+  "click>=8.1,<9",
+  "chromadb>=1.0,<2",
+  "qdrant-client>=1.14,<2",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<9"]
+pgvector = ["psycopg[binary]>=3.1,<4"]
+
+[project.scripts]
+vectorbench = "vectorbench.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+addopts = "-q"
+testpaths = ["tests"]
